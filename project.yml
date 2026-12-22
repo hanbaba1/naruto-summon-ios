@@ -1,0 +1,19 @@
+name: SummonTimer
+options:
+  bundleIdPrefix: com.hanzhenghang
+targets:
+  SummonTimer:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [SummonTimer]
+    info:
+      path: SummonTimer/Info.plist
+      properties:
+        CFBundleDisplayName: 通灵计时
+        UILaunchStoryboardName: ""
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hanzhenghang.summontimer
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
